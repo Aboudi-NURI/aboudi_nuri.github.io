@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aboudi-nuri.github.io/aboudi_nuri.github.io/sitemap.xml
